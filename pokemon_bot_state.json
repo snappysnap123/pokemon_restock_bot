@@ -204,7 +204,6 @@
     "Adaman - Time Gazer - 083/067 - JAPANESE HR Rainbow Rare": true,
     "Zisu - Time Gazer - 085/067 - JAPANESE HR Rainbow Rare": true,
     "Origin Dialga VSTAR - Time Gazer - 086/067 - JAPANESE UR Gold Rare": true,
-    "Path to the Peak - Time Gazer - 088/067 - JAPANESE UR Gold Rare": false,
     "Origin Palkia V - Space Juggler - 022/067 - JAPANESE RR Holo": true,
     "Kleavor VSTAR - Space Juggler - 041/067 - JAPANESE RRR Holo": true,
     "Beedrill V - Space Juggler - 068/067 - JAPANESE SR Holo Full Art": true,
@@ -249,7 +248,8 @@
     "Hisuian Goodra - Dark Phantasma - 055/071 - JAPANESE Holo Rare": true,
     "Hisuian Goodra V - Dark Phantasma - 056/071 - JAPANESE RR Holo": true,
     "Volo - Dark Phantasma - 067/071 - JAPANESE Holo Rare": true,
-    "Spiritomb - Dark Phantasma - 076/071 - JAPANESE CHR Holo": true
+    "Spiritomb - Dark Phantasma - 076/071 - JAPANESE CHR Holo": true,
+    "Hisuian Electrode V - Dark Phantasma - 078/071 - JAPANESE SR Holo Full Art": true
   },
   "TCG Collector NZ_products": {
     "Pokemon TCG: Scarlet & Violet: Unova Heavy Hitters Premium Collection *Sealed*": false,
@@ -319,7 +319,7 @@
   },
   "WP Games_products": {
     "Ultra Pro 2-1/2\" x 3-1/2\" Soft Card Sleeves - 100 Pack": true,
-    "Ultra Pro Toploader 3\" x 4\" 35pt - 25 Pack (Regular Clear)": true,
+    "Ultra Pro Toploader 3\" x 4\" 35pt - 25 Pack (Regular Clear)": false,
     "Pokemon TCG: Scarlet & Violet - Journey Together Blister Booster Pack": false
   },
   "Animal Kingdoms_products": {
@@ -343,7 +343,6 @@
     "Pokemon TCG Mega Evolution - Perfect Order Booster - x36 Boosters SEALED BOX": true,
     "Pokemon TCG Lumiose City Mini Tin Set": true,
     "Pokemon TCG - 4 Pocket Premium Snap Binder Green": true,
-    "2024 Pokemon TCG World Championships Deck - The 'Don": true,
     "Pokemon TCG - Trainer's Toolkit 2025": true,
     "Pokemon TCG - League Battle Deck Miraidon ex": true,
     "Pokemon TCG - League Battle Deck Origin Forme Palkia VSTAR": true,
@@ -389,7 +388,6 @@
     "Pokemon TCG - 4 Pocket Premium Snap Binder Red": true,
     "Pokemon TCG Mega Lucario ex League Battle Deck": true,
     "2025 Pokemon TCG World Championships Deck - Riley Deck": true,
-    "2025 Pokemon TCG World Championships Deck - Yuya Deck": true,
     "2025 Pokemon TCG World Championships Deck - Jose Deck": true,
     "Pokemon TCG Ultra Pro - Pokemon Lillie and Clefairy 100+ Deck Box": true,
     "Pokemon TCG Mini Portfolio Q4 2026 With Booster": true,
@@ -410,6 +408,7 @@
     "Pokemon TCG Mega Greninja ex Premium Collection": false,
     "2024 Pokemon TCG World Championships Deck - Ancient Toolbox": false,
     "2024 Pokemon TCG World Championships Deck - Regidrago Vstar": false,
+    "2024 Pokemon TCG World Championships Deck - The 'Don": false,
     "Pokemon TCG ULTRA PRO Pokemon Binder 9 Pocket - Shimmering Skyline": false,
     "Pokemon TCG ULTRA PRO Full View Deck Box - Tinkaton": false,
     "Pokemon TCG Mega Evolutions - Perfect Order Three Booster Blister": false,
@@ -445,6 +444,7 @@
     "Pokemon TCG Mega Evolution - Perfect Order Elite Trainer Box": false,
     "Pokemon TCG Mega Evolution - Pitch Black Elite Trainer Box": false,
     "Pokemon TCG: Mega Evolution - Delta Reign Booster Bundle": false,
+    "2025 Pokemon TCG World Championships Deck - Yuya Deck": false,
     "2025 Pokemon TCG World Championships Deck - Liao Deck": false,
     "Pokemon TCG 30th Celebration Figure Collection - Mew": false,
     "Pokemon TCG 30th Celebration Figure Collection - Mewtwo": false,
