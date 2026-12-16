@@ -131,13 +131,11 @@
     "**CLEARANCE** Mew Nanoblock Set": true,
     "**CLEARANCE** Flareon Nanoblock Set": true,
     "**CLEARANCE** Eevee Nanoblock Set": true,
-    "**CLEARANCE** Snorlax Nanoblock Set": false,
     "Lucario Nanoblock Set": true,
     "Orbeetle V - Vivid Voltage - 020/185 - Holo Ultra Rare": true,
     "Zarude V - Vivid Voltage - 022/185 - Holo Ultra Rare": true,
     "Galarian Darmanitan V - Vivid Voltage - 036/185 - Holo Ultra Rare": true,
     "Drapion V - Vivid Voltage - 106/185 - Holo Ultra Rare": true,
-    "**CLEARANCE** Charmander Nanoblock Set": false,
     "Pokemon Center Kanazawa Special Pikachu Box *Japanese*": true,
     "#37 Hitmontop - Pok\u00e9mon League (July 2001) - WotC Black Star Promo (LP+)": true,
     "#31 Cleffa - Pok\u00e9mon League (February 2001) - WotC Black Star Promo": true,
@@ -156,7 +154,7 @@
     "Rocket's Zapdos - Promo Card Pack 25th Anniversary - 008/025 - JAPANESE Holo": true,
     "Cleffa - Promo Card Pack 25th Anniversary - 009/025 - JAPANESE Holo": true,
     "Team Magma's Groudon - Promo Card Pack 25th Anniversary - 011/025 - JAPANESE Holo": true,
-    "Rocket's Admin - Promo Card Pack 25th Anniversary - 013/025 - JAPANESE Holo": true,
+    "Rocket's Admin - Promo Card Pack 25th Anniversary - 013/025 - JAPANESE Holo": false,
     "Mew ex - Promo Card Pack 25th Anniversary - 014/025 - JAPANESE Holo": true,
     "Gardevoir ex - Promo Card Pack 25th Anniversary - 015/025 - JAPANESE Holo": true,
     "Claydol - Promo Card Pack 25th Anniversary - 016/025 - JAPANESE Holo": true,
@@ -249,7 +247,9 @@
     "Radiant Hisuian Sneasler - Dark Phantasma - 046/071 - JAPANESE K Holo": true,
     "Radiant Steelix - Dark Phantasma - 050/071 - JAPANESE K Holo": true,
     "Hisuian Goodra - Dark Phantasma - 055/071 - JAPANESE Holo Rare": true,
-    "Hisuian Goodra V - Dark Phantasma - 056/071 - JAPANESE RR Holo": true
+    "Hisuian Goodra V - Dark Phantasma - 056/071 - JAPANESE RR Holo": true,
+    "Volo - Dark Phantasma - 067/071 - JAPANESE Holo Rare": true,
+    "Spiritomb - Dark Phantasma - 076/071 - JAPANESE CHR Holo": true
   },
   "TCG Collector NZ_products": {
     "Pokemon TCG: Scarlet & Violet: Unova Heavy Hitters Premium Collection *Sealed*": false,
@@ -259,6 +259,7 @@
     "Pokemon TCG: Mini Portfolio (September 2026) *Sealed*": true
   },
   "Card Masters_products": {
+    "Pokemon Aura Seeker Booster Box - Japanese": true,
     "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle": false,
     "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box": false,
     "Pokemon: Gem Pack Vol: 7 Booster Box - Simplified Chinese": true,
@@ -370,6 +371,7 @@
     "Pokemon TCG Deck Protector Sleeves x65 - Greninja": true,
     "Pokemon TCG ULTRA PRO Deck Protector Sleeves x65 - Pikachu & Mimikyu": true,
     "Pokemon TCG ULTRA PRO Deck Protector Sleeves x65 - Trick Room - Gardevoir": true,
+    "Pokemon TCG: Ascended Heroes Focused Fighters Premium Collection": true,
     "Pokemon TCG ULTRA PRO Pokemon Portfolio 9 Pocket - Battle Styles": true,
     "Pokemon Alcove Click Deck Box - Trick Room": true,
     "Pokemon Alcove Click Deck Box - Khalos": true,
@@ -429,7 +431,6 @@
     "Pokemon TCG 30th Celebration Booster Bundle": false,
     "Pokemon TCG 30th Celebration Mini Tin - Sealed Set of 10": false,
     "Pokemon TCG: 30th Celebration Battle Deck - Umbreon ex": false,
-    "Pokemon TCG: Ascended Heroes Focused Fighters Premium Collection": false,
     "Pokemon TCG: 30th Celebration Battle Deck - Espeon ex": false,
     "Pokemon TCG 30th Celebration Tin - Sylveon": false,
     "Pokemon TCG 30th Celebration Tin - Greninja": false,
